@@ -1,0 +1,138 @@
+{
+  "name": "Alex Muster",
+  "headline": "Maschinenbauingenieur - Entwicklung",
+  "tagline": "KONSTRUKTION | SIMULATION | AUTOMATISIERUNG",
+  "contact": [
+    "alex@example.com",
+    "+49 000 000000",
+    "Musterstadt"
+  ],
+  "short_profile": [
+    "B.Eng. Maschinenbau",
+    "Beispielprofil",
+    "Entwicklung & CAD"
+  ],
+  "languages": [
+    "Deutsch",
+    "Englisch"
+  ],
+  "workstyle": [
+    "systematisch analysieren",
+    "fertigungsgerecht denken",
+    "Lösungen validieren"
+  ],
+  "profile": "Fiktives Beispielprofil für die Dokumentenvorlage. Erfahrungen und Angaben sind durch nachweisbare eigene Inhalte zu ersetzen.",
+  "experience": [
+    {
+      "title": "Beispielprojekt - Konstruktion",
+      "period": "2025 - 2026",
+      "organization": "Mustertechnik GmbH",
+      "details": [
+        "Mechanische Baugruppen entworfen und dokumentiert.",
+        "Anforderungen untersucht und Entwürfe bewertet."
+      ]
+    },
+    {
+      "title": "Beispielprojekt - Simulation",
+      "period": "2024 - 2025",
+      "organization": "Musterhochschule",
+      "details": [
+        "Ein numerisches Modell aufgebaut und Ergebnisse überprüft."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "organization": "Musterhochschule",
+      "period": "2022 - 2025",
+      "title": "B.Eng. Maschinenbau",
+      "details": [
+        "Beispiel: Konstruktion und Entwicklung."
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "title": "Konstruktion",
+      "intro": "Beispiel einer technischen Kompetenz.",
+      "bullets": [
+        "Eigene belegbare Projekterfahrung eintragen.",
+        "Methodik und Ergebnisse nachvollziehbar darstellen."
+      ],
+      "tools": "CAD"
+    },
+    {
+      "title": "Simulation",
+      "intro": "Beispiel einer technischen Kompetenz.",
+      "bullets": [
+        "Eigene belegbare Projekterfahrung eintragen.",
+        "Methodik und Ergebnisse nachvollziehbar darstellen."
+      ],
+      "tools": "CAE"
+    },
+    {
+      "title": "Systemdynamik",
+      "intro": "Beispiel einer technischen Kompetenz.",
+      "bullets": [
+        "Eigene belegbare Projekterfahrung eintragen.",
+        "Methodik und Ergebnisse nachvollziehbar darstellen."
+      ],
+      "tools": "Modellierung"
+    },
+    {
+      "title": "Validierung",
+      "intro": "Beispiel einer technischen Kompetenz.",
+      "bullets": [
+        "Eigene belegbare Projekterfahrung eintragen.",
+        "Methodik und Ergebnisse nachvollziehbar darstellen."
+      ],
+      "tools": "Messtechnik"
+    },
+    {
+      "title": "Werkstoffe",
+      "intro": "Beispiel einer technischen Kompetenz.",
+      "bullets": [
+        "Eigene belegbare Projekterfahrung eintragen.",
+        "Methodik und Ergebnisse nachvollziehbar darstellen."
+      ],
+      "tools": "Materialanalyse"
+    },
+    {
+      "title": "Produktentwicklung",
+      "intro": "Beispiel einer technischen Kompetenz.",
+      "bullets": [
+        "Eigene belegbare Projekterfahrung eintragen.",
+        "Methodik und Ergebnisse nachvollziehbar darstellen."
+      ],
+      "tools": "CAD / PDM"
+    },
+    {
+      "title": "Strömungsmechanik",
+      "intro": "Beispiel einer technischen Kompetenz.",
+      "bullets": [
+        "Eigene belegbare Projekterfahrung eintragen.",
+        "Methodik und Ergebnisse nachvollziehbar darstellen."
+      ],
+      "tools": "CFD"
+    },
+    {
+      "title": "Automatisierung",
+      "intro": "Beispiel einer technischen Kompetenz.",
+      "bullets": [
+        "Eigene belegbare Projekterfahrung eintragen.",
+        "Methodik und Ergebnisse nachvollziehbar darstellen."
+      ],
+      "tools": "Python"
+    }
+  ],
+  "toolchains": [
+    {
+      "category": "CAD / PDM",
+      "tools": "Eigene Programme eintragen"
+    },
+    {
+      "category": "SIMULATION",
+      "tools": "Eigene Programme eintragen"
+    }
+  ]
+}

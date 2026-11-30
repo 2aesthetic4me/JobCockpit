@@ -1,0 +1,19 @@
+{
+  "name": "Alex Muster",
+  "contact_line": "Musterstadt · alex@example.com · +49 000 000000",
+  "recipient_lines": [
+    "Mustertechnik GmbH",
+    "Personalabteilung",
+    "Musterweg 1",
+    "12345 Musterstadt"
+  ],
+  "date": "30.11.2026",
+  "subject": "Bewerbung als Entwicklungsingenieur (m/w/d)",
+  "greeting": "Sehr geehrte Damen und Herren,",
+  "paragraphs": [
+    "Die Verbindung aus mechanischer Entwicklung und praktischer Umsetzung interessiert mich besonders. Ihre ausgeschriebene Position bietet die Möglichkeit, technische Konzepte systematisch zu entwickeln und zu validieren.",
+    "Im Rahmen meiner bisherigen Beispielprojekte habe ich Baugruppen modelliert, technische Randbedingungen untersucht und konstruktive Lösungen dokumentiert. Dabei stand eine nachvollziehbare und fertigungsgerechte Vorgehensweise im Vordergrund.",
+    "Ich möchte meine Kenntnisse in einem interdisziplinären Entwicklungsteam einbringen und weiterentwickeln. Über ein persönliches Gespräch freue ich mich."
+  ],
+  "closing": "Mit freundlichen Grüßen"
+}

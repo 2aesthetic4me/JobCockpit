@@ -1,0 +1,7 @@
+*.json
+!*.example.json
+*.pdf
+*.png
+*.jpg
+*.jpeg
+__pycache__/

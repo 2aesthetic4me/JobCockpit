@@ -71,3 +71,8 @@ Siehe `TESTBERICHT.md`. Die Anwendung wurde aus dem vorhandenen Drive-Quellarchi
 Dieses ZIP ist als eigenständiger Quellcode-Stand zur privaten Weitergabe vorgesehen. `.gitignore` schützt gängige lokale Datenpfade vor versehentlichem Commit, ist aber keine Garantie. Ein privates Repository ist für den ersten Test sinnvoll. Vor einer öffentlichen Veröffentlichung: Code- und Lizenzrechte prüfen, Lizenz bewusst auswählen, Secrets/Personendaten nochmals prüfen und GUI-/Live-Tests abschließen. Es wurde keine Open-Source-Lizenz eigenmächtig vergeben. Keine echten Profilordner, SQL-Dateien, Tokens, private PDFs oder Einstellungen hochladen.
 
 Detaillierte Upload-Schritte: [docs/GITHUB.md](docs/GITHUB.md).
+
+
+## Originalnahes BlueFade-Design (optionale Python-Vorlagen)
+
+Unter [design_examples/bluefade](design_examples/bluefade/README.md) befinden sich personenfreie Ableitungen der ursprünglichen Anschreiben- und Lebenslaufgeneratoren mit JSON-Beispielen. Sie sind separat ausführbar; die vorhandene neutrale Dokumentenerstellung bleibt unverändert.
