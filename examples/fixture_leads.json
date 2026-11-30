@@ -1,0 +1,5 @@
+[
+  {"company": "Beispielfirma A", "title": "Junior Mechanical Design Engineer", "location": "Ulm", "url": "https://beispielfirma-a.jobs.personio.de/job/123", "source": "SYNTHETIC TEST"},
+  {"company": "Beispielfirma A", "title": "Junior Mechanical Design Engineer", "location": "Stuttgart", "url": "https://beispielfirma-a.jobs.personio.de/job/124", "source": "SYNTHETIC TEST"},
+  {"company": "Beispielfirma B", "title": "Berechnungsingenieur FEM", "location": "Reutlingen", "url": "https://beispielfirma-b.jobs.personio.de/job/345", "source": "SYNTHETIC TEST"}
+]

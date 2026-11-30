@@ -1,0 +1,9 @@
+{
+  "name": "Alex Muster",
+  "contact": ["Musterstadt", "alex@example.invalid"],
+  "summary": "Beispielprofil für die technische Demonstration. Durch eigene belegbare Angaben ersetzen.",
+  "experience": [{"title":"Musterposition", "period":"2023 – 2025", "organization":"Beispielbetrieb", "details":["Beispielaufgabe: technische Dokumentation erstellt."]}],
+  "education": [{"title":"Beispielabschluss", "period":"2020 – 2023", "organization":"Beispieleinrichtung", "details":[]}],
+  "skills": ["Beispielkenntnis A", "Beispielkenntnis B"],
+  "languages": ["Beispielsprache"]
+}

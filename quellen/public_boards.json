@@ -1,0 +1,379 @@
+{
+  "schema": "jobcockpit.public-boards/1",
+  "purpose": "Oeffentliche, nicht authentifizierte ATS-Feeds; Firmen-/Boardkennungen stammen aus zuvor verlinkten konkreten Karriere-URLs und sind beim Abruf erneut auf Gueltigkeit zu pruefen.",
+  "europe_wide": true,
+  "allow_austria_remote": true,
+  "boards": [
+    {
+      "company": "PhysicsX",
+      "provider": "greenhouse",
+      "token": "physicsx",
+      "enabled": false
+    },
+    {
+      "company": "SimScale",
+      "provider": "greenhouse",
+      "token": "simscale",
+      "enabled": false
+    },
+    {
+      "company": "Agile Robots",
+      "provider": "greenhouse",
+      "token": "agilerobotsse",
+      "enabled": false
+    },
+    {
+      "company": "Rocket Factory Augsburg",
+      "provider": "greenhouse",
+      "token": "rocketfactoryaugsburgag",
+      "enabled": false
+    },
+    {
+      "company": "Neural Concept",
+      "provider": "ashby",
+      "token": "neuralconcept",
+      "enabled": false
+    },
+    {
+      "company": "Focused Energy",
+      "provider": "ashby",
+      "token": "focused",
+      "enabled": false
+    },
+    {
+      "company": "RobCo",
+      "provider": "ashby",
+      "token": "robco",
+      "enabled": false
+    },
+    {
+      "company": "Harmattan AI",
+      "provider": "ashby",
+      "token": "harmattan-ai",
+      "enabled": false
+    },
+    {
+      "company": "RIVR",
+      "provider": "lever",
+      "token": "rivr",
+      "enabled": false
+    },
+    {
+      "company": "fruitcore robotics",
+      "provider": "personio",
+      "token": "fruitcore-robotics-gmbh",
+      "host": "jobs.personio.de",
+      "enabled": false
+    },
+    {
+      "company": "Wandelbots",
+      "provider": "personio",
+      "token": "wandelbots",
+      "host": "jobs.personio.de",
+      "enabled": false
+    },
+    {
+      "company": "AWM",
+      "provider": "personio",
+      "token": "awm-ag",
+      "host": "jobs.personio.de",
+      "enabled": false
+    },
+    {
+      "company": "HyImpulse",
+      "provider": "personio",
+      "token": "hyimpulse-technologies-gmbh",
+      "host": "jobs.personio.de",
+      "enabled": false
+    },
+    {
+      "company": "Mynaric",
+      "provider": "personio",
+      "token": "mynaric",
+      "host": "jobs.personio.de",
+      "enabled": false
+    },
+    {
+      "company": "Swissbit",
+      "provider": "personio",
+      "token": "swissbit",
+      "host": "jobs.personio.de",
+      "enabled": false
+    },
+    {
+      "company": "ZIM Aircraft Seating",
+      "provider": "personio",
+      "token": "zim-aircraft-seating-gmbh",
+      "host": "jobs.personio.de",
+      "enabled": false
+    },
+    {
+      "company": "Vaionic",
+      "provider": "personio",
+      "token": "vaionic",
+      "host": "jobs.personio.de",
+      "enabled": false
+    },
+    {
+      "company": "Astro- und Feinwerktechnik",
+      "provider": "personio",
+      "token": "astrofein",
+      "host": "jobs.personio.de",
+      "enabled": false
+    },
+    {
+      "company": "REMA",
+      "provider": "personio",
+      "token": "rema-gruppe",
+      "host": "jobs.personio.de",
+      "enabled": false
+    },
+    {
+      "company": "Leantechnik",
+      "provider": "personio",
+      "token": "leantechnik",
+      "host": "jobs.personio.com",
+      "enabled": false
+    },
+    {
+      "company": "Blaser Group",
+      "provider": "personio",
+      "token": "blaser-group-gmbh",
+      "host": "jobs.personio.com",
+      "enabled": false
+    },
+    {
+      "company": "VisiConsult",
+      "provider": "personio",
+      "token": "visiconsult-x-ray-systems-solutions-gmbh",
+      "host": "jobs.personio.com",
+      "enabled": false
+    },
+    {
+      "company": "Bundesagentur für Arbeit",
+      "provider": "arbeitsagentur",
+      "token": "Berechnungsingenieur",
+      "enabled": false
+    },
+    {
+      "company": "Bundesagentur für Arbeit",
+      "provider": "arbeitsagentur",
+      "token": "Entwicklungsingenieur",
+      "enabled": false
+    },
+    {
+      "company": "Bundesagentur für Arbeit",
+      "provider": "arbeitsagentur",
+      "token": "Konstrukteur",
+      "enabled": false
+    },
+    {
+      "company": "Bundesagentur für Arbeit",
+      "provider": "arbeitsagentur",
+      "token": "Versuchsingenieur",
+      "enabled": false
+    },
+    {
+      "company": "Bundesagentur für Arbeit",
+      "provider": "arbeitsagentur",
+      "token": "Automatisierung",
+      "enabled": false
+    },
+    {
+      "company": "Bundesagentur für Arbeit",
+      "provider": "arbeitsagentur",
+      "token": "Robotik",
+      "enabled": false
+    },
+    {
+      "company": "Bundesagentur für Arbeit",
+      "provider": "arbeitsagentur",
+      "token": "Projektingenieur",
+      "enabled": false
+    },
+    {
+      "company": "AIRMO GmbH",
+      "provider": "personio",
+      "token": "airmo",
+      "host": "jobs.personio.com",
+      "enabled": false,
+      "origin": "Belegte Stellen-URL aus bestehender JobCockpit-Historie; Feed-Funktion beim Lauf zu pruefen"
+    },
+    {
+      "company": "Bertram Elektrotechnik GmbH",
+      "provider": "personio",
+      "token": "bertram",
+      "host": "jobs.personio.de",
+      "enabled": false,
+      "origin": "Belegte Stellen-URL aus bestehender JobCockpit-Historie; Feed-Funktion beim Lauf zu pruefen"
+    },
+    {
+      "company": "Blackwave GmbH",
+      "provider": "personio",
+      "token": "blackwave",
+      "host": "jobs.personio.com",
+      "enabled": false,
+      "origin": "Belegte Stellen-URL aus bestehender JobCockpit-Historie; Feed-Funktion beim Lauf zu pruefen"
+    },
+    {
+      "company": "d.u.h.Group GmbH",
+      "provider": "personio",
+      "token": "duh-group-gmbh",
+      "host": "jobs.personio.de",
+      "enabled": false,
+      "origin": "Belegte Stellen-URL aus bestehender JobCockpit-Historie; Feed-Funktion beim Lauf zu pruefen"
+    },
+    {
+      "company": "deltaVision GmbH",
+      "provider": "personio",
+      "token": "deltavision",
+      "host": "jobs.personio.com",
+      "enabled": false,
+      "origin": "Belegte Stellen-URL aus bestehender JobCockpit-Historie; Feed-Funktion beim Lauf zu pruefen"
+    },
+    {
+      "company": "ERMAFA Sondermaschinen- und Anlagenbau GmbH",
+      "provider": "personio",
+      "token": "ermafa-sondermaschinen",
+      "host": "jobs.personio.com",
+      "enabled": false,
+      "origin": "Belegte Stellen-URL aus bestehender JobCockpit-Historie; Feed-Funktion beim Lauf zu pruefen"
+    },
+    {
+      "company": "IKN GmbH",
+      "provider": "personio",
+      "token": "ikn-gmbh",
+      "host": "jobs.personio.com",
+      "enabled": false,
+      "origin": "Belegte Stellen-URL aus bestehender JobCockpit-Historie; Feed-Funktion beim Lauf zu pruefen"
+    },
+    {
+      "company": "JOB Group",
+      "provider": "personio",
+      "token": "job-group",
+      "host": "jobs.personio.de",
+      "enabled": false,
+      "origin": "Belegte Stellen-URL aus bestehender JobCockpit-Historie; Feed-Funktion beim Lauf zu pruefen"
+    },
+    {
+      "company": "MR PLAN GmbH",
+      "provider": "personio",
+      "token": "mr-plan-gmbh",
+      "host": "jobs.personio.de",
+      "enabled": false,
+      "origin": "Belegte Stellen-URL aus bestehender JobCockpit-Historie; Feed-Funktion beim Lauf zu pruefen"
+    },
+    {
+      "company": "Photonics Systems Group",
+      "provider": "personio",
+      "token": "photonics-systems-holding-gmbh",
+      "host": "jobs.personio.com",
+      "enabled": false,
+      "origin": "Belegte Stellen-URL aus bestehender JobCockpit-Historie; Feed-Funktion beim Lauf zu pruefen"
+    },
+    {
+      "company": "pmX Group",
+      "provider": "personio",
+      "token": "pmx",
+      "host": "jobs.personio.com",
+      "enabled": false,
+      "origin": "Belegte Stellen-URL aus bestehender JobCockpit-Historie; Feed-Funktion beim Lauf zu pruefen"
+    },
+    {
+      "company": "QCG Computer GmbH",
+      "provider": "personio",
+      "token": "qcg",
+      "host": "jobs.personio.de",
+      "enabled": false,
+      "origin": "Belegte Stellen-URL aus bestehender JobCockpit-Historie; Feed-Funktion beim Lauf zu pruefen"
+    },
+    {
+      "company": "QuantumDiamonds GmbH",
+      "provider": "personio",
+      "token": "quantum-diamond",
+      "host": "jobs.personio.de",
+      "enabled": false,
+      "origin": "Belegte Stellen-URL aus bestehender JobCockpit-Historie; Feed-Funktion beim Lauf zu pruefen"
+    },
+    {
+      "company": "SAEKI",
+      "provider": "personio",
+      "token": "saeki",
+      "host": "jobs.personio.com",
+      "enabled": false,
+      "origin": "Belegte Stellen-URL aus bestehender JobCockpit-Historie; Feed-Funktion beim Lauf zu pruefen"
+    },
+    {
+      "company": "STARK",
+      "provider": "personio",
+      "token": "stark",
+      "host": "jobs.personio.com",
+      "enabled": false,
+      "origin": "Belegte Stellen-URL aus bestehender JobCockpit-Historie; Feed-Funktion beim Lauf zu pruefen"
+    },
+    {
+      "company": "METZEN Industries",
+      "provider": "personio",
+      "token": "metzen",
+      "host": "jobs.personio.de",
+      "enabled": false,
+      "origin": "Aus konkreter im Web geprüfter Karriereseite; Feed beim Live-Lauf gesondert prüfen"
+    },
+    {
+      "company": "SL Rasch",
+      "provider": "personio",
+      "token": "sl-rasch-gmbh",
+      "host": "jobs.personio.de",
+      "enabled": false,
+      "origin": "Aus konkreter im Web geprüfter Karriereseite; Feed beim Live-Lauf gesondert prüfen"
+    },
+    {
+      "company": "Unchained Robotics",
+      "provider": "personio",
+      "token": "unchained-robotics-gmbh",
+      "host": "jobs.personio.de",
+      "enabled": false,
+      "origin": "Aus konkreter im Web geprüfter Karriereseite; Feed beim Live-Lauf gesondert prüfen"
+    },
+    {
+      "company": "FRANKA ROBOTICS",
+      "provider": "personio",
+      "token": "franka-robotics",
+      "host": "jobs.personio.de",
+      "enabled": false,
+      "origin": "Aus konkreter im Web geprüfter Karriereseite; Feed beim Live-Lauf gesondert prüfen"
+    },
+    {
+      "company": "Broadcast Solutions",
+      "provider": "personio",
+      "token": "broadcast-solutions",
+      "host": "jobs.personio.de",
+      "enabled": false,
+      "origin": "Aus konkreter im Web geprüfter Karriereseite; Feed beim Live-Lauf gesondert prüfen"
+    },
+    {
+      "company": "Clera",
+      "provider": "ashby",
+      "token": "clera",
+      "host": "",
+      "enabled": false,
+      "origin": "Aus konkreter im Web geprüfter Karriereseite; Feed beim Live-Lauf gesondert prüfen"
+    },
+    {
+      "company": "Orbital Robotics",
+      "provider": "ashby",
+      "token": "Orbital-Robotics",
+      "host": "",
+      "enabled": false,
+      "origin": "Aus konkreter im Web geprüfter Karriereseite; Feed beim Live-Lauf gesondert prüfen"
+    },
+    {
+      "company": "Rhoda AI",
+      "provider": "ashby",
+      "token": "rhoda-ai",
+      "host": "",
+      "enabled": false,
+      "origin": "Aus konkreter im Web geprüfter Karriereseite; Feed beim Live-Lauf gesondert prüfen"
+    }
+  ]
+}

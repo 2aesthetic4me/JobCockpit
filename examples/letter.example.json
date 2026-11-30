@@ -1,0 +1,8 @@
+{
+  "recipient_lines": ["Beispielunternehmen", "Personalabteilung", "Musterstraße 1", "Musterstadt"],
+  "date": "01.01.2027",
+  "subject": "Bewerbung auf die Musterposition",
+  "greeting": "Sehr geehrte Damen und Herren,",
+  "paragraphs": ["Dieses Anschreiben demonstriert ausschließlich die Dokumentvorlage. Bitte vor Verwendung durch eigene, belegbare und stellenspezifische Inhalte ersetzen.", "Hier stehen eigene Erfahrungen und konkrete Beispiele zur ausgeschriebenen Position."],
+  "closing": "Mit freundlichen Grüßen"
+}

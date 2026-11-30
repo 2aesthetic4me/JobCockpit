@@ -1,0 +1,7 @@
+customtkinter>=5.2,<6
+openpyxl>=3.1,<4
+pypdf>=5,<7
+reportlab>=4,<5
+keyring>=25,<26
+truststore>=0.10,<1
+tzdata>=2025.1

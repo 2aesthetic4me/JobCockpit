@@ -1,0 +1,27 @@
+name: Offline tests and Windows GUI smoke
+on: [push, pull_request, workflow_dispatch]
+jobs:
+  tests:
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [windows-latest, ubuntu-latest]
+        python: ['3.11', '3.12']
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - if: runner.os == 'Linux'
+        run: sudo apt-get update && sudo apt-get install -y xvfb xauth python3-tk
+      - run: python -m pip install -r requirements.txt -r requirements-dev.txt
+      - run: python -m tools.community_check
+      - run: python -m pytest -q -rs
+      - if: runner.os == 'Windows'
+        run: python -m tools.gui_smoke
+        timeout-minutes: 2
+      - if: runner.os == 'Linux'
+        run: xvfb-run -a python -m tools.gui_smoke
+        timeout-minutes: 2

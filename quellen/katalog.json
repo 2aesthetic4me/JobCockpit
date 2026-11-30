@@ -1,0 +1,894 @@
+{
+  "schema": "jobcockpit.quellenkatalog/1",
+  "stand": "2026-10-29",
+  "herkunft": "Basis 06.10.2026; am 29.10.2026 um regionale offizielle Arbeitgeberseiten erweitert, kontrolliert über Webrecherche. Neue Quellen manuell, nicht automatisch freigegeben.",
+  "suchbegriffe": {
+    "deutsch": [
+      "Berechnungsingenieur",
+      "CAE-Ingenieur",
+      "FEM-Ingenieur",
+      "Simulationsingenieur",
+      "Entwicklungsingenieur",
+      "Konstruktionsingenieur",
+      "Strukturdynamik",
+      "Strukturmechanik",
+      "Betriebsfestigkeit",
+      "Festigkeitsberechnung",
+      "Mehrkörpersimulation / MKS",
+      "CFD-Ingenieur",
+      "Versuchsingenieur",
+      "Testingenieur",
+      "Validierungsingenieur",
+      "Systemingenieur",
+      "Robotikingenieur",
+      "Automatisierungsingenieur",
+      "Applikationsingenieur",
+      "Digital Twin",
+      "Maschinenbau Berufseinstieg",
+      "Maschinenbau Absolvent",
+      "CAD Consultant",
+      "NX Consultant",
+      "Ingenieur Quereinstieg",
+      "Projektingenieur Automatisierung",
+      "Konstrukteur Berufseinstieg",
+      "Versorgungstechnik Ingenieur",
+      "Inbetriebnahmeingenieur"
+    ],
+    "englisch": [
+      "Mechanical Engineer",
+      "Graduate Mechanical Engineer",
+      "Junior Mechanical Engineer",
+      "Simulation Engineer",
+      "CAE Engineer",
+      "FEA Engineer",
+      "FEM Engineer",
+      "Structural Engineer",
+      "Stress Engineer",
+      "Structural Dynamics Engineer",
+      "Durability Engineer",
+      "Fatigue Engineer",
+      "CFD Engineer",
+      "Multibody Dynamics Engineer",
+      "Test Engineer",
+      "Validation Engineer",
+      "Systems Engineer",
+      "Robotics Engineer",
+      "Mechanical Design Engineer",
+      "Application Engineer",
+      "Digital Twin Engineer",
+      "Physics AI",
+      "Physics-Informed Machine Learning",
+      "Scientific Machine Learning",
+      "Engineering AI",
+      "AI for Engineering",
+      "Surrogate Modeling",
+      "Reduced Order Modeling",
+      "Machine Learning Engineer Simulation"
+    ]
+  },
+  "quellen": [
+    {
+      "name": "LinkedIn Jobs",
+      "kategorie": "1. Top-20 Jobplattformen",
+      "beschreibung": "Engineering, Deep Tech, internationale Rollen, Start-ups, direkte Recruiter-Kontakte",
+      "base_url": "https://de.linkedin.com/jobs",
+      "source_type": "manuell",
+      "automatisch": false,
+      "search_url_template": "https://www.linkedin.com/jobs/search/?keywords={q}&location=Deutschland",
+      "hinweis": "Nutzungsbedingungen verbieten automatisches Auslesen; nur im Browser oeffnen."
+    },
+    {
+      "name": "StepStone",
+      "kategorie": "1. Top-20 Jobplattformen",
+      "beschreibung": "Große deutsche Industrieunternehmen, Maschinenbau, Entwicklung, Konstruktion",
+      "base_url": "https://www.stepstone.de/jobs",
+      "source_type": "manuell",
+      "automatisch": false,
+      "search_url_template": "https://www.stepstone.de/jobs/{q}",
+      "hinweis": "Nutzungsbedingungen verbieten automatisches Auslesen; nur im Browser oeffnen."
+    },
+    {
+      "name": "Indeed Deutschland",
+      "kategorie": "1. Top-20 Jobplattformen",
+      "beschreibung": "Sehr breite Suche, viele Firmenwebseiten und kleinere Arbeitgeber",
+      "base_url": "https://de.indeed.com/",
+      "source_type": "manuell",
+      "automatisch": false,
+      "search_url_template": "https://de.indeed.com/jobs?q={q}&l=Deutschland",
+      "hinweis": "Nutzungsbedingungen verbieten automatisches Auslesen; nur im Browser oeffnen."
+    },
+    {
+      "name": "Bundesagentur für Arbeit – Jobsuche",
+      "kategorie": "1. Top-20 Jobplattformen",
+      "beschreibung": "Sehr große Abdeckung in Deutschland, auch Mittelstand und weniger sichtbare Arbeitgeber",
+      "base_url": "https://www.arbeitsagentur.de/jobsuche/",
+      "source_type": "ba_api",
+      "endpoint": "https://rest.arbeitsagentur.de/jobboerse/jobsuche-service/pc/v6/jobs",
+      "hinweis": "Offizielle Jobsuche-API, Header X-API-Key: jobboerse-jobsuche, Parameter was, wo, umkreis, veroeffentlichtseit, size<=100, page. v4 liefert 403. Deckt auch viele Firmen der Liste ab (Siemens Energy, Rheinmetall, Airbus ...).",
+      "automatisch": true
+    },
+    {
+      "name": "Get in Engineering",
+      "kategorie": "1. Top-20 Jobplattformen",
+      "beschreibung": "Sehr passend für Ingenieur:innen, Absolvent:innen und Young Professionals",
+      "base_url": "https://www.get-in-engineering.de/",
+      "source_type": "manuell",
+      "automatisch": false,
+      "hinweis": "Kein offener Feed gefunden (JavaScript-Portal, 403 oder TLS-Problem); im Browser oeffnen."
+    },
+    {
+      "name": "jobvector",
+      "kategorie": "1. Top-20 Jobplattformen",
+      "beschreibung": "Ingenieurwesen, Naturwissenschaften, High-Tech, Forschung und Entwicklung",
+      "base_url": "https://www.jobvector.de/",
+      "source_type": "manuell",
+      "automatisch": false,
+      "hinweis": "Kein offener Feed gefunden (JavaScript-Portal, 403 oder TLS-Problem); im Browser oeffnen."
+    },
+    {
+      "name": "XING Jobs",
+      "kategorie": "1. Top-20 Jobplattformen",
+      "beschreibung": "DACH-Markt, deutsche Industrie, Recruiter-Netzwerk",
+      "base_url": "https://www.xing.com/jobs",
+      "source_type": "manuell",
+      "automatisch": false,
+      "search_url_template": "https://www.xing.com/jobs/search?keywords={q}",
+      "hinweis": "Nutzungsbedingungen verbieten automatisches Auslesen; nur im Browser oeffnen."
+    },
+    {
+      "name": "Jobware",
+      "kategorie": "1. Top-20 Jobplattformen",
+      "beschreibung": "Fach- und Führungskräfte, deutscher Mittelstand, technische Rollen",
+      "base_url": "https://www.jobware.de/",
+      "source_type": "manuell",
+      "automatisch": false,
+      "hinweis": "Kein offener Feed gefunden (JavaScript-Portal, 403 oder TLS-Problem); im Browser oeffnen."
+    },
+    {
+      "name": "stellenanzeigen.de",
+      "kategorie": "1. Top-20 Jobplattformen",
+      "beschreibung": "Mittelstand, Industrie, regionale technische Arbeitgeber",
+      "base_url": "https://www.stellenanzeigen.de/",
+      "source_type": "manuell",
+      "automatisch": false,
+      "hinweis": "Kein offener Feed gefunden (JavaScript-Portal, 403 oder TLS-Problem); im Browser oeffnen."
+    },
+    {
+      "name": "Hays Jobsuche",
+      "kategorie": "1. Top-20 Jobplattformen",
+      "beschreibung": "Engineering-Projekte, Festanstellung, Arbeitnehmerüberlassung, große Industriekunden",
+      "base_url": "https://www.hays.de/jobsuche/stellenangebote-jobs",
+      "source_type": "manuell",
+      "automatisch": false,
+      "hinweis": "Kein offener Feed gefunden (JavaScript-Portal, 403 oder TLS-Problem); im Browser oeffnen."
+    },
+    {
+      "name": "Glassdoor Jobs",
+      "kategorie": "1. Top-20 Jobplattformen",
+      "beschreibung": "Internationale Firmen + Gehalts- und Arbeitgeberinformationen",
+      "base_url": "https://www.glassdoor.de/Job/index.htm",
+      "source_type": "manuell",
+      "automatisch": false,
+      "hinweis": "Nutzungsbedingungen verbieten automatisches Auslesen; nur im Browser oeffnen."
+    },
+    {
+      "name": "Academic Positions",
+      "kategorie": "1. Top-20 Jobplattformen | 5. Forschung / Promotion / wissenschaftliche Engineering-Stellen",
+      "beschreibung": "Promotionen, wissenschaftliche Mitarbeit, Forschung in Europa",
+      "base_url": "https://academicpositions.com/",
+      "source_type": "manuell",
+      "automatisch": false,
+      "hinweis": "Kein offener Feed gefunden (JavaScript-Portal, 403 oder TLS-Problem); im Browser oeffnen."
+    },
+    {
+      "name": "EURAXESS Jobs",
+      "kategorie": "1. Top-20 Jobplattformen | 5. Forschung / Promotion / wissenschaftliche Engineering-Stellen",
+      "beschreibung": "PhD, Research Engineer, wissenschaftliche Stellen in ganz Europa",
+      "base_url": "https://euraxess.ec.europa.eu/jobs",
+      "source_type": "manuell",
+      "automatisch": false,
+      "search_url_template": "https://euraxess.ec.europa.eu/jobs/search?keywords={q}",
+      "hinweis": "Kein offener Feed gefunden (JavaScript-Portal, 403 oder TLS-Problem); im Browser oeffnen."
+    },
+    {
+      "name": "academics.de",
+      "kategorie": "1. Top-20 Jobplattformen",
+      "beschreibung": "Deutsche Hochschulen, Forschungsinstitute, wissenschaftliche Mitarbeit",
+      "base_url": "https://www.academics.de/stellenanzeigen",
+      "source_type": "manuell",
+      "automatisch": false,
+      "hinweis": "Kein offener Feed gefunden (JavaScript-Portal, 403 oder TLS-Problem); im Browser oeffnen."
+    },
+    {
+      "name": "Absolventa",
+      "kategorie": "1. Top-20 Jobplattformen",
+      "beschreibung": "Berufseinstieg, Graduate-, Junior- und Trainee-Stellen",
+      "base_url": "https://www.absolventa.de/jobs",
+      "source_type": "manuell",
+      "automatisch": false,
+      "hinweis": "Kein offener Feed gefunden (JavaScript-Portal, 403 oder TLS-Problem); im Browser oeffnen."
+    },
+    {
+      "name": "jobs.ch",
+      "kategorie": "1. Top-20 Jobplattformen",
+      "beschreibung": "Schweiz – Industrie, Engineering, Maschinenbau",
+      "base_url": "https://www.jobs.ch/en/vacancies/",
+      "source_type": "manuell",
+      "automatisch": false,
+      "search_url_template": "https://www.jobs.ch/en/vacancies/?term={q}",
+      "hinweis": "Kein offener Feed gefunden (JavaScript-Portal, 403 oder TLS-Problem); im Browser oeffnen."
+    },
+    {
+      "name": "AcademicTransfer",
+      "kategorie": "1. Top-20 Jobplattformen | 5. Forschung / Promotion / wissenschaftliche Engineering-Stellen",
+      "beschreibung": "Niederlande – PhD, Research, University Engineering",
+      "base_url": "https://www.academictransfer.com/en/",
+      "source_type": "manuell",
+      "automatisch": false,
+      "hinweis": "Kein offener Feed gefunden (JavaScript-Portal, 403 oder TLS-Problem); im Browser oeffnen."
+    },
+    {
+      "name": "EURES",
+      "kategorie": "1. Top-20 Jobplattformen",
+      "beschreibung": "EU-/EWR-weite Jobsuche",
+      "base_url": "https://eures.europa.eu/index_en",
+      "source_type": "manuell",
+      "automatisch": false,
+      "hinweis": "Kein offener Feed gefunden (JavaScript-Portal, 403 oder TLS-Problem); im Browser oeffnen."
+    },
+    {
+      "name": "Make it in Germany – Job Listings",
+      "kategorie": "1. Top-20 Jobplattformen",
+      "beschreibung": "Internationale und deutsche Fachkräfte-Stellen",
+      "base_url": "https://www.make-it-in-germany.com/en/working-in-germany/job-listings",
+      "source_type": "manuell",
+      "automatisch": false,
+      "hinweis": "Kein offener Feed gefunden (JavaScript-Portal, 403 oder TLS-Problem); im Browser oeffnen."
+    },
+    {
+      "name": "Monster Deutschland",
+      "kategorie": "1. Top-20 Jobplattformen",
+      "beschreibung": "Ergänzende breite Jobsuche",
+      "base_url": "https://www.monster.de/jobs",
+      "source_type": "manuell",
+      "automatisch": false,
+      "search_url_template": "https://www.monster.de/jobs/suche?q={q}",
+      "hinweis": "Nutzungsbedingungen verbieten automatisches Auslesen; nur im Browser oeffnen."
+    },
+    {
+      "name": "Jooble",
+      "kategorie": "1. Top-20 Jobplattformen",
+      "beschreibung": "",
+      "base_url": "https://de.jooble.org/",
+      "source_type": "manuell",
+      "automatisch": false,
+      "search_url_template": "https://de.jooble.org/SearchResult?ukw={q}",
+      "hinweis": "Nutzungsbedingungen verbieten automatisches Auslesen; nur im Browser oeffnen."
+    },
+    {
+      "name": "Bosch",
+      "kategorie": "2. Große relevante Arbeitgeber – direkte Karriereportale / A. Sehr hohe Priorität: Maschinenbau, CAE, Simulation, Entwicklung, Automatisierung",
+      "beschreibung": "Entwicklung, Simulation, Fertigung, Robotik, Industrie 4.0, Testing",
+      "base_url": "https://jobs.bosch.de/",
+      "source_type": "smartrecruiters",
+      "endpoint": "https://api.smartrecruiters.com/v1/companies/BoschGroup/postings?q={q}&country=de&limit=100",
+      "hinweis": "Umfasst auch Bosch Rexroth.",
+      "automatisch": true
+    },
+    {
+      "name": "Bosch Rexroth",
+      "kategorie": "2. Große relevante Arbeitgeber – direkte Karriereportale / A. Sehr hohe Priorität: Maschinenbau, CAE, Simulation, Entwicklung, Automatisierung",
+      "beschreibung": "Automation, Motion Control, Hydraulik, Mechatronik, Simulation",
+      "base_url": "https://www.boschrexroth.com/en/dc/career/",
+      "source_type": "manuell",
+      "automatisch": false,
+      "hinweis": "Kein offener Feed gefunden (JavaScript-Portal, 403 oder TLS-Problem); im Browser oeffnen."
+    },
+    {
+      "name": "Siemens",
+      "kategorie": "2. Große relevante Arbeitgeber – direkte Karriereportale / A. Sehr hohe Priorität: Maschinenbau, CAE, Simulation, Entwicklung, Automatisierung | 3. Besonders wichtige Watchlist: CAE + AI + Machine Learning + Physics AI",
+      "beschreibung": "Digital Engineering, Automatisierung, Simulation, Systems Engineering",
+      "base_url": "https://jobs.siemens.com/careers",
+      "source_type": "manuell",
+      "automatisch": false,
+      "hinweis": "Kein offener Feed gefunden (JavaScript-Portal, 403 oder TLS-Problem); im Browser oeffnen."
+    },
+    {
+      "name": "Siemens Energy",
+      "kategorie": "2. Große relevante Arbeitgeber – direkte Karriereportale / A. Sehr hohe Priorität: Maschinenbau, CAE, Simulation, Entwicklung, Automatisierung",
+      "beschreibung": "Turbomaschinen, Strukturmechanik, Thermik, CFD, Mechanical Integrity",
+      "base_url": "https://jobs.siemens-energy.com/de_DE/jobs/SearchJobsGermany",
+      "source_type": "manuell",
+      "automatisch": false,
+      "hinweis": "Kein offener Feed gefunden (JavaScript-Portal, 403 oder TLS-Problem); im Browser oeffnen."
+    },
+    {
+      "name": "TRUMPF",
+      "kategorie": "2. Große relevante Arbeitgeber – direkte Karriereportale / A. Sehr hohe Priorität: Maschinenbau, CAE, Simulation, Entwicklung, Automatisierung",
+      "beschreibung": "Maschinenentwicklung, Lasertechnik, Mechatronik, Simulation, Fertigung",
+      "base_url": "https://www.trumpf.com/de_DE/karriere/",
+      "source_type": "manuell",
+      "automatisch": false,
+      "hinweis": "Kein offener Feed gefunden (JavaScript-Portal, 403 oder TLS-Problem); im Browser oeffnen."
+    },
+    {
+      "name": "ZEISS",
+      "kategorie": "2. Große relevante Arbeitgeber – direkte Karriereportale / A. Sehr hohe Priorität: Maschinenbau, CAE, Simulation, Entwicklung, Automatisierung",
+      "beschreibung": "Präzisionsmechanik, Messtechnik, Optik, Simulation, High-Tech",
+      "base_url": "https://www.zeiss.com/career/",
+      "source_type": "manuell",
+      "automatisch": false,
+      "hinweis": "Kein offener Feed gefunden (JavaScript-Portal, 403 oder TLS-Problem); im Browser oeffnen."
+    },
+    {
+      "name": "Schaeffler",
+      "kategorie": "2. Große relevante Arbeitgeber – direkte Karriereportale / A. Sehr hohe Priorität: Maschinenbau, CAE, Simulation, Entwicklung, Automatisierung",
+      "beschreibung": "Mechanik, Simulation, Strukturdynamik, Antriebstechnik, Automotive",
+      "base_url": "https://www.schaeffler.com/de/karriere/jobs/",
+      "source_type": "manuell",
+      "automatisch": false,
+      "hinweis": "Kein offener Feed gefunden (JavaScript-Portal, 403 oder TLS-Problem); im Browser oeffnen."
+    },
+    {
+      "name": "ZF",
+      "kategorie": "2. Große relevante Arbeitgeber – direkte Karriereportale / A. Sehr hohe Priorität: Maschinenbau, CAE, Simulation, Entwicklung, Automatisierung",
+      "beschreibung": "CAE, Vehicle Dynamics, Mechanical Engineering, Systems Engineering",
+      "base_url": "https://jobs.zf.com/?locale=de_DE",
+      "source_type": "successfactors_rss",
+      "endpoint": "https://jobs.zf.com/services/rss/job/?locale=de_DE&keywords={q}",
+      "hinweis": "SAP SuccessFactors RSS, max. ca. 20-50 Treffer pro Suchbegriff; enthaelt auch Auslandsstellen (Ort im Titel in Klammern).",
+      "automatisch": true
+    },
+    {
+      "name": "Liebherr",
+      "kategorie": "2. Große relevante Arbeitgeber – direkte Karriereportale / A. Sehr hohe Priorität: Maschinenbau, CAE, Simulation, Entwicklung, Automatisierung",
+      "beschreibung": "Maschinenbau, Konstruktion, Simulation, Hydraulik, Aerospace",
+      "base_url": "https://www.liebherr.com/de-de/karriere/offene-stellen-3364212",
+      "source_type": "manuell",
+      "automatisch": false,
+      "hinweis": "Kein offener Feed gefunden (JavaScript-Portal, 403 oder TLS-Problem); im Browser oeffnen."
+    },
+    {
+      "name": "KUKA",
+      "kategorie": "2. Große relevante Arbeitgeber – direkte Karriereportale / A. Sehr hohe Priorität: Maschinenbau, CAE, Simulation, Entwicklung, Automatisierung",
+      "beschreibung": "Robotik, Automatisierung, Mechatronik, Systemintegration",
+      "base_url": "https://www.kuka.com/de-de/unternehmen/karriere/stellenangebote",
+      "source_type": "manuell",
+      "automatisch": false,
+      "hinweis": "Kein offener Feed gefunden (JavaScript-Portal, 403 oder TLS-Problem); im Browser oeffnen."
+    },
+    {
+      "name": "Festo",
+      "kategorie": "2. Große relevante Arbeitgeber – direkte Karriereportale / A. Sehr hohe Priorität: Maschinenbau, CAE, Simulation, Entwicklung, Automatisierung",
+      "beschreibung": "Automatisierung, Pneumatik, Mechatronik, Produktentwicklung",
+      "base_url": "https://www.festo.com/de/de/e/karriere/stellenangebote-und-bewerbung-id_32325/",
+      "source_type": "manuell",
+      "automatisch": false,
+      "hinweis": "Kein offener Feed gefunden (JavaScript-Portal, 403 oder TLS-Problem); im Browser oeffnen."
+    },
+    {
+      "name": "SEW-EURODRIVE",
+      "kategorie": "2. Große relevante Arbeitgeber – direkte Karriereportale / A. Sehr hohe Priorität: Maschinenbau, CAE, Simulation, Entwicklung, Automatisierung",
+      "beschreibung": "Antriebstechnik, Automatisierung, Simulation, Produktentwicklung",
+      "base_url": "https://www.sew-eurodrive.de/karriere/karriere.html",
+      "source_type": "manuell",
+      "automatisch": false,
+      "hinweis": "Kein offener Feed gefunden (JavaScript-Portal, 403 oder TLS-Problem); im Browser oeffnen."
+    },
+    {
+      "name": "Voith",
+      "kategorie": "2. Große relevante Arbeitgeber – direkte Karriereportale / A. Sehr hohe Priorität: Maschinenbau, CAE, Simulation, Entwicklung, Automatisierung",
+      "beschreibung": "Turbomaschinen, Anlagenbau, Simulation, Mechanik, Energie",
+      "base_url": "https://jobs.voith.com/?locale=de_DE",
+      "source_type": "successfactors_rss",
+      "endpoint": "https://jobs.voith.com/services/rss/job/?locale=de_DE&keywords={q}",
+      "hinweis": "SAP SuccessFactors RSS, max. ca. 20-50 Treffer pro Suchbegriff; enthaelt auch Auslandsstellen (Ort im Titel in Klammern).",
+      "automatisch": true
+    },
+    {
+      "name": "AVL",
+      "kategorie": "2. Große relevante Arbeitgeber – direkte Karriereportale / A. Sehr hohe Priorität: Maschinenbau, CAE, Simulation, Entwicklung, Automatisierung",
+      "beschreibung": "Fahrzeugentwicklung, Simulation, Test, CAE, Systems Engineering",
+      "base_url": "https://jobs.avl.com/?locale=de_DE",
+      "source_type": "successfactors_rss",
+      "endpoint": "https://jobs.avl.com/services/rss/job/?locale=de_DE&keywords={q}",
+      "hinweis": "SAP SuccessFactors RSS, max. ca. 20-50 Treffer pro Suchbegriff; enthaelt auch Auslandsstellen (Ort im Titel in Klammern).",
+      "automatisch": true
+    },
+    {
+      "name": "Atlas Copco",
+      "kategorie": "2. Große relevante Arbeitgeber – direkte Karriereportale / A. Sehr hohe Priorität: Maschinenbau, CAE, Simulation, Entwicklung, Automatisierung",
+      "beschreibung": "Maschinenbau, Verdichter, Thermodynamik, CFD/FEA, Entwicklung",
+      "base_url": "https://www.atlascopcogroup.com/en/careers",
+      "source_type": "manuell",
+      "automatisch": false,
+      "hinweis": "Kein offener Feed gefunden (JavaScript-Portal, 403 oder TLS-Problem); im Browser oeffnen."
+    },
+    {
+      "name": "Airbus",
+      "kategorie": "2. Große relevante Arbeitgeber – direkte Karriereportale / B. Aerospace / Defence / High-Tech",
+      "beschreibung": "Strukturmechanik, FEM, Testing, Space, Systems Engineering",
+      "base_url": "https://www.airbus.com/en/careers",
+      "source_type": "manuell",
+      "automatisch": false,
+      "hinweis": "Kein offener Feed gefunden (JavaScript-Portal, 403 oder TLS-Problem); im Browser oeffnen."
+    },
+    {
+      "name": "MTU Aero Engines",
+      "kategorie": "2. Große relevante Arbeitgeber – direkte Karriereportale / B. Aerospace / Defence / High-Tech",
+      "beschreibung": "FEM, Strukturmechanik, Thermik, CFD, Turbomaschinen",
+      "base_url": "https://www.mtu.de/de/karriere/jobboerse/",
+      "source_type": "manuell",
+      "automatisch": false,
+      "hinweis": "Kein offener Feed gefunden (JavaScript-Portal, 403 oder TLS-Problem); im Browser oeffnen."
+    },
+    {
+      "name": "Rolls-Royce",
+      "kategorie": "2. Große relevante Arbeitgeber – direkte Karriereportale / B. Aerospace / Defence / High-Tech",
+      "beschreibung": "Triebwerke, Mechanical Design, Structural/Stress Analysis, Thermofluids",
+      "base_url": "https://careers.rolls-royce.com/germany",
+      "source_type": "manuell",
+      "automatisch": false,
+      "hinweis": "Kein offener Feed gefunden (JavaScript-Portal, 403 oder TLS-Problem); im Browser oeffnen."
+    },
+    {
+      "name": "Rheinmetall",
+      "kategorie": "2. Große relevante Arbeitgeber – direkte Karriereportale / B. Aerospace / Defence / High-Tech",
+      "beschreibung": "FEM, Mechanik, Systems Engineering, Simulation, Defence",
+      "base_url": "https://www.rheinmetall.com/de/karriere/aktuelle-stellenangebote",
+      "source_type": "manuell",
+      "automatisch": false,
+      "hinweis": "Kein offener Feed gefunden (JavaScript-Portal, 403 oder TLS-Problem); im Browser oeffnen."
+    },
+    {
+      "name": "Diehl Defence / Diehl Aviation",
+      "kategorie": "2. Große relevante Arbeitgeber – direkte Karriereportale / B. Aerospace / Defence / High-Tech",
+      "beschreibung": "Entwicklung, Mechanik, Simulation, Systems Engineering",
+      "base_url": "https://new.diehl.com/career/de/jobs-bewerbung/stellenboerse",
+      "source_type": "manuell",
+      "automatisch": false,
+      "hinweis": "Kein offener Feed gefunden (JavaScript-Portal, 403 oder TLS-Problem); im Browser oeffnen."
+    },
+    {
+      "name": "HENSOLDT",
+      "kategorie": "2. Große relevante Arbeitgeber – direkte Karriereportale / B. Aerospace / Defence / High-Tech",
+      "beschreibung": "Systems Engineering, Sensorik, Integration, V&V",
+      "base_url": "https://jobs.hensoldt.net/",
+      "source_type": "successfactors_rss",
+      "endpoint": "https://jobs.hensoldt.net/services/rss/job/?locale=de_DE&keywords={q}",
+      "hinweis": "SAP SuccessFactors RSS, max. ca. 20-50 Treffer pro Suchbegriff; enthaelt auch Auslandsstellen (Ort im Titel in Klammern).",
+      "automatisch": true
+    },
+    {
+      "name": "KNDS",
+      "kategorie": "2. Große relevante Arbeitgeber – direkte Karriereportale / B. Aerospace / Defence / High-Tech",
+      "beschreibung": "Defence, Vehicle Engineering, Mechanik, Simulation",
+      "base_url": "https://knds.com/en/career",
+      "source_type": "manuell",
+      "automatisch": false,
+      "hinweis": "Kein offener Feed gefunden (JavaScript-Portal, 403 oder TLS-Problem); im Browser oeffnen."
+    },
+    {
+      "name": "OHB",
+      "kategorie": "2. Große relevante Arbeitgeber – direkte Karriereportale / B. Aerospace / Defence / High-Tech",
+      "beschreibung": "Space Systems, Mechanical Engineering, Structures, Thermal",
+      "base_url": "https://www.ohb.de/de/karriere",
+      "source_type": "manuell",
+      "automatisch": false,
+      "hinweis": "Kein offener Feed gefunden (JavaScript-Portal, 403 oder TLS-Problem); im Browser oeffnen."
+    },
+    {
+      "name": "IABG",
+      "kategorie": "2. Große relevante Arbeitgeber – direkte Karriereportale / B. Aerospace / Defence / High-Tech",
+      "beschreibung": "Test, Simulation, Systems Engineering, V&V, Defence/Aerospace",
+      "base_url": "https://www.iabg.de/karriere/",
+      "source_type": "manuell",
+      "automatisch": false,
+      "hinweis": "Kein offener Feed gefunden (JavaScript-Portal, 403 oder TLS-Problem); im Browser oeffnen."
+    },
+    {
+      "name": "BMW Group",
+      "kategorie": "2. Große relevante Arbeitgeber – direkte Karriereportale / C. Automotive / Mobility",
+      "beschreibung": "Fahrzeugentwicklung, CAE, Struktur, Testing, Produktion",
+      "base_url": "https://jobs.bmwgroup.com/?locale=de_DE",
+      "source_type": "successfactors_rss",
+      "endpoint": "https://jobs.bmwgroup.com/services/rss/job/?locale=de_DE&keywords={q}",
+      "hinweis": "SAP SuccessFactors RSS, max. ca. 20-50 Treffer pro Suchbegriff; enthaelt auch Auslandsstellen (Ort im Titel in Klammern).",
+      "automatisch": true
+    },
+    {
+      "name": "Mercedes-Benz",
+      "kategorie": "2. Große relevante Arbeitgeber – direkte Karriereportale / C. Automotive / Mobility",
+      "beschreibung": "Konstruktion, Simulation, Versuch, Produktion, Digital Engineering",
+      "base_url": "https://jobs.mercedes-benz.com/",
+      "source_type": "manuell",
+      "automatisch": false,
+      "hinweis": "Kein offener Feed gefunden (JavaScript-Portal, 403 oder TLS-Problem); im Browser oeffnen."
+    },
+    {
+      "name": "Porsche",
+      "kategorie": "2. Große relevante Arbeitgeber – direkte Karriereportale / C. Automotive / Mobility",
+      "beschreibung": "Fahrzeugentwicklung, Simulation, Konstruktion, Testing",
+      "base_url": "https://jobs.porsche.com/",
+      "source_type": "manuell",
+      "automatisch": false,
+      "hinweis": "Kein offener Feed gefunden (JavaScript-Portal, 403 oder TLS-Problem); im Browser oeffnen."
+    },
+    {
+      "name": "Audi",
+      "kategorie": "2. Große relevante Arbeitgeber – direkte Karriereportale / C. Automotive / Mobility",
+      "beschreibung": "Entwicklung, Simulation, Fahrzeugsysteme, Testing",
+      "base_url": "https://www.audi.com/de/careers/",
+      "source_type": "manuell",
+      "automatisch": false,
+      "hinweis": "Kein offener Feed gefunden (JavaScript-Portal, 403 oder TLS-Problem); im Browser oeffnen."
+    },
+    {
+      "name": "MAHLE",
+      "kategorie": "2. Große relevante Arbeitgeber – direkte Karriereportale / C. Automotive / Mobility",
+      "beschreibung": "Thermomanagement, CFD, Mechanik, Produktentwicklung",
+      "base_url": "https://careers.mahle.com/",
+      "source_type": "successfactors_rss",
+      "endpoint": "https://careers.mahle.com/services/rss/job/?locale=de_DE&keywords={q}",
+      "hinweis": "SAP SuccessFactors RSS, max. ca. 20-50 Treffer pro Suchbegriff; enthaelt auch Auslandsstellen (Ort im Titel in Klammern).",
+      "automatisch": true
+    },
+    {
+      "name": "Brose",
+      "kategorie": "2. Große relevante Arbeitgeber – direkte Karriereportale / C. Automotive / Mobility",
+      "beschreibung": "Mechatronik, Produktentwicklung, Simulation, Testing",
+      "base_url": "https://www.brose.com/de-de/karriere/",
+      "source_type": "manuell",
+      "automatisch": false,
+      "hinweis": "Kein offener Feed gefunden (JavaScript-Portal, 403 oder TLS-Problem); im Browser oeffnen."
+    },
+    {
+      "name": "PhysicsX",
+      "kategorie": "3. Besonders wichtige Watchlist: CAE + AI + Machine Learning + Physics AI",
+      "beschreibung": "Physics AI, Surrogate Models, CFD/FEA-Daten, ML für Engineering",
+      "base_url": "https://www.physicsx.ai/careers",
+      "source_type": "greenhouse",
+      "endpoint": "https://boards-api.greenhouse.io/v1/boards/physicsx/jobs",
+      "hinweis": "Keine serverseitige Suche, Suchbegriffe lokal filtern.",
+      "automatisch": true
+    },
+    {
+      "name": "Neural Concept",
+      "kategorie": "3. Besonders wichtige Watchlist: CAE + AI + Machine Learning + Physics AI",
+      "beschreibung": "Deep Learning für CAD/CAE, Surrogate Modeling, Engineering AI",
+      "base_url": "https://www.neuralconcept.com/careers",
+      "source_type": "ashby",
+      "endpoint": "https://api.ashbyhq.com/posting-api/job-board/neuralconcept",
+      "hinweis": "Keine serverseitige Suche, Suchbegriffe lokal filtern.",
+      "automatisch": true
+    },
+    {
+      "name": "SimScale",
+      "kategorie": "3. Besonders wichtige Watchlist: CAE + AI + Machine Learning + Physics AI",
+      "beschreibung": "Cloud-native CAE/CFD/FEM, moderne Simulation-Plattform",
+      "base_url": "https://www.simscale.com/jobs/",
+      "source_type": "greenhouse",
+      "endpoint": "https://boards-api.greenhouse.io/v1/boards/simscale/jobs",
+      "hinweis": "Keine serverseitige Suche, Suchbegriffe lokal filtern.",
+      "automatisch": true
+    },
+    {
+      "name": "Dive CAE",
+      "kategorie": "3. Besonders wichtige Watchlist: CAE + AI + Machine Learning + Physics AI",
+      "beschreibung": "Cloud-/meshfreie Simulation, CAE, AI-gestützte Engineering-Workflows",
+      "base_url": "https://www.divecae.com/career",
+      "source_type": "manuell",
+      "automatisch": false,
+      "hinweis": "Kein offener Feed gefunden (JavaScript-Portal, 403 oder TLS-Problem); im Browser oeffnen."
+    },
+    {
+      "name": "Dr.Q / askdrq",
+      "kategorie": "3. Besonders wichtige Watchlist: CAE + AI + Machine Learning + Physics AI",
+      "beschreibung": "FEM + KI/LLM-basierte Bedienung und Engineering-Automatisierung; aktuell eher direkt beobachten/ansprechen",
+      "base_url": "https://www.askdrq.com/de/ueber-uns",
+      "source_type": "manuell",
+      "automatisch": false,
+      "hinweis": "Kein offener Feed gefunden (JavaScript-Portal, 403 oder TLS-Problem); im Browser oeffnen."
+    },
+    {
+      "name": "Altair",
+      "kategorie": "3. Besonders wichtige Watchlist: CAE + AI + Machine Learning + Physics AI",
+      "beschreibung": "HyperMesh, OptiStruct, Simulation, HPC, Data Analytics, AI",
+      "base_url": "https://www.altair.de/careers/",
+      "source_type": "manuell",
+      "automatisch": false,
+      "hinweis": "Kein offener Feed gefunden (JavaScript-Portal, 403 oder TLS-Problem); im Browser oeffnen."
+    },
+    {
+      "name": "Ansys / Synopsys",
+      "kategorie": "3. Besonders wichtige Watchlist: CAE + AI + Machine Learning + Physics AI",
+      "beschreibung": "FEM, CFD, Multiphysics, Simulation Software, AI",
+      "base_url": "https://ansys.synopsys.com/de-de/careers",
+      "source_type": "manuell",
+      "automatisch": false,
+      "hinweis": "Kein offener Feed gefunden (JavaScript-Portal, 403 oder TLS-Problem); im Browser oeffnen."
+    },
+    {
+      "name": "Dassault Systèmes / SIMULIA",
+      "kategorie": "3. Besonders wichtige Watchlist: CAE + AI + Machine Learning + Physics AI",
+      "beschreibung": "Abaqus, Simulia, Digital Twin, Simulation",
+      "base_url": "https://www.3ds.com/careers",
+      "source_type": "manuell",
+      "automatisch": false,
+      "hinweis": "Kein offener Feed gefunden (JavaScript-Portal, 403 oder TLS-Problem); im Browser oeffnen."
+    },
+    {
+      "name": "Cadence / BETA CAE Systems",
+      "kategorie": "3. Besonders wichtige Watchlist: CAE + AI + Machine Learning + Physics AI",
+      "beschreibung": "ANSA/META, CAE, Physics AI, Simulation Software",
+      "base_url": "https://www.cadence.com/en_US/home/company/careers.html",
+      "source_type": "manuell",
+      "automatisch": false,
+      "hinweis": "Kein offener Feed gefunden (JavaScript-Portal, 403 oder TLS-Problem); im Browser oeffnen."
+    },
+    {
+      "name": "Dürr Group",
+      "kategorie": "4. Weitere große Industrieunternehmen zum regelmäßigen Prüfen",
+      "beschreibung": "Anlagenbau, Automatisierung, Fertigungstechnik",
+      "base_url": "https://www.durr-group.com/de/karriere",
+      "source_type": "manuell",
+      "automatisch": false,
+      "hinweis": "Kein offener Feed gefunden (JavaScript-Portal, 403 oder TLS-Problem); im Browser oeffnen."
+    },
+    {
+      "name": "GROB",
+      "kategorie": "4. Weitere große Industrieunternehmen zum regelmäßigen Prüfen",
+      "beschreibung": "Werkzeugmaschinen, Automatisierung, Produktionssysteme",
+      "base_url": "https://www.grobgroup.com/karriere/",
+      "source_type": "manuell",
+      "automatisch": false,
+      "hinweis": "Kein offener Feed gefunden (JavaScript-Portal, 403 oder TLS-Problem); im Browser oeffnen."
+    },
+    {
+      "name": "thyssenkrupp",
+      "kategorie": "4. Weitere große Industrieunternehmen zum regelmäßigen Prüfen",
+      "beschreibung": "Maschinenbau, Automotive, Anlagenbau, Defence",
+      "base_url": "https://jobs.thyssenkrupp.com/",
+      "source_type": "manuell",
+      "automatisch": false,
+      "hinweis": "Kein offener Feed gefunden (JavaScript-Portal, 403 oder TLS-Problem); im Browser oeffnen."
+    },
+    {
+      "name": "ANDRITZ",
+      "kategorie": "4. Weitere große Industrieunternehmen zum regelmäßigen Prüfen",
+      "beschreibung": "Anlagenbau, Turbomaschinen, Energie, Mechanical Engineering",
+      "base_url": "https://careers.andritz.com/",
+      "source_type": "successfactors_rss",
+      "endpoint": "https://careers.andritz.com/services/rss/job/?locale=de_DE&keywords={q}",
+      "hinweis": "SAP SuccessFactors RSS, max. ca. 20-50 Treffer pro Suchbegriff; enthaelt auch Auslandsstellen (Ort im Titel in Klammern).",
+      "automatisch": true
+    },
+    {
+      "name": "MAN / TRATON",
+      "kategorie": "4. Weitere große Industrieunternehmen zum regelmäßigen Prüfen",
+      "beschreibung": "Nutzfahrzeuge, Simulation, Entwicklung",
+      "base_url": "https://traton.com/en/career/",
+      "source_type": "manuell",
+      "automatisch": false,
+      "hinweis": "Kein offener Feed gefunden (JavaScript-Portal, 403 oder TLS-Problem); im Browser oeffnen."
+    },
+    {
+      "name": "Continental",
+      "kategorie": "4. Weitere große Industrieunternehmen zum regelmäßigen Prüfen",
+      "beschreibung": "Automotive, Simulation, Testing, Systems Engineering",
+      "base_url": "https://jobs.continental.com/",
+      "source_type": "manuell",
+      "automatisch": false,
+      "hinweis": "Kein offener Feed gefunden (JavaScript-Portal, 403 oder TLS-Problem); im Browser oeffnen."
+    },
+    {
+      "name": "Webasto",
+      "kategorie": "4. Weitere große Industrieunternehmen zum regelmäßigen Prüfen",
+      "beschreibung": "Thermomanagement, Produktentwicklung, Automotive",
+      "base_url": "https://jobs.webasto.com/",
+      "source_type": "successfactors_rss",
+      "endpoint": "https://jobs.webasto.com/services/rss/job/?locale=de_DE&keywords={q}",
+      "hinweis": "SAP SuccessFactors RSS, max. ca. 20-50 Treffer pro Suchbegriff; enthaelt auch Auslandsstellen (Ort im Titel in Klammern).",
+      "automatisch": true
+    },
+    {
+      "name": "MANN+HUMMEL",
+      "kategorie": "4. Weitere große Industrieunternehmen zum regelmäßigen Prüfen",
+      "beschreibung": "Strömung, Filtration, CFD, Produktentwicklung",
+      "base_url": "https://jobs.mann-hummel.com/",
+      "source_type": "manuell",
+      "automatisch": false,
+      "hinweis": "Kein offener Feed gefunden (JavaScript-Portal, 403 oder TLS-Problem); im Browser oeffnen."
+    },
+    {
+      "name": "Kärcher",
+      "kategorie": "4. Weitere große Industrieunternehmen zum regelmäßigen Prüfen",
+      "beschreibung": "Produktentwicklung, Konstruktion, Simulation",
+      "base_url": "https://www.kaercher.com/de/inside-kaercher/karriere.html",
+      "source_type": "manuell",
+      "automatisch": false,
+      "hinweis": "Kein offener Feed gefunden (JavaScript-Portal, 403 oder TLS-Problem); im Browser oeffnen."
+    },
+    {
+      "name": "Krones",
+      "kategorie": "4. Weitere große Industrieunternehmen zum regelmäßigen Prüfen",
+      "beschreibung": "Maschinenbau, Automatisierung, Konstruktion",
+      "base_url": "https://www.krones.com/de/unternehmen/karriere.php",
+      "source_type": "manuell",
+      "automatisch": false,
+      "hinweis": "Kein offener Feed gefunden (JavaScript-Portal, 403 oder TLS-Problem); im Browser oeffnen."
+    },
+    {
+      "name": "Fraunhofer",
+      "kategorie": "5. Forschung / Promotion / wissenschaftliche Engineering-Stellen",
+      "beschreibung": "Anwendungsnahe Forschung, Produktion, Robotik, Simulation, KI",
+      "base_url": "https://jobs.fraunhofer.de/",
+      "source_type": "manuell",
+      "automatisch": false,
+      "hinweis": "Kein offener Feed gefunden (JavaScript-Portal, 403 oder TLS-Problem); im Browser oeffnen."
+    },
+    {
+      "name": "DLR",
+      "kategorie": "5. Forschung / Promotion / wissenschaftliche Engineering-Stellen",
+      "beschreibung": "Aerospace, Simulation, Robotik, Strukturen, CFD",
+      "base_url": "https://www.dlr.de/de/karriere",
+      "source_type": "manuell",
+      "automatisch": false,
+      "hinweis": "Kein offener Feed gefunden (JavaScript-Portal, 403 oder TLS-Problem); im Browser oeffnen."
+    },
+    {
+      "name": "Forschungszentrum Jülich",
+      "kategorie": "5. Forschung / Promotion / wissenschaftliche Engineering-Stellen",
+      "beschreibung": "Simulation, Scientific Computing, Engineering, AI",
+      "base_url": "https://www.fz-juelich.de/de/karriere",
+      "source_type": "manuell",
+      "automatisch": false,
+      "hinweis": "Kein offener Feed gefunden (JavaScript-Portal, 403 oder TLS-Problem); im Browser oeffnen."
+    },
+    {
+      "name": "Helmholtz",
+      "kategorie": "5. Forschung / Promotion / wissenschaftliche Engineering-Stellen",
+      "beschreibung": "Forschungsstellen und Promotionen",
+      "base_url": "https://www.helmholtz.de/karriere/",
+      "source_type": "manuell",
+      "automatisch": false,
+      "hinweis": "Kein offener Feed gefunden (JavaScript-Portal, 403 oder TLS-Problem); im Browser oeffnen."
+    },
+    {
+      "name": "Max-Planck-Gesellschaft",
+      "kategorie": "5. Forschung / Promotion / wissenschaftliche Engineering-Stellen",
+      "beschreibung": "Forschung, wissenschaftliche Stellen",
+      "base_url": "https://www.mpg.de/stellenangebote",
+      "source_type": "manuell",
+      "automatisch": false,
+      "hinweis": "Kein offener Feed gefunden (JavaScript-Portal, 403 oder TLS-Problem); im Browser oeffnen."
+    },
+    {
+      "name": "Google Jobs",
+      "kategorie": "1. Top-20 Jobplattformen / Zusätzliche Meta-Suche",
+      "beschreibung": "Meta-Suche ueber Google",
+      "base_url": "https://www.google.com/search?q=jobs",
+      "source_type": "manuell",
+      "automatisch": false,
+      "search_url_template": "https://www.google.com/search?q={q}+jobs&ibp=htl;jobs",
+      "hinweis": "Nur im Browser oeffnen."
+    },
+    {
+      "name": "AVAT Automation Tübingen",
+      "kategorie": "3. Regionale Arbeitgeber und öffentliche Träger",
+      "beschreibung": "Automatisierung, industrielle Steuerungs- und Regelungstechnik, Systemintegration; Tübingen",
+      "base_url": "https://www.avat.de/karriere/jobangebote",
+      "source_type": "manuell",
+      "automatisch": false,
+      "hinweis": "Offizielle Karriereseite manuell öffnen; keine unbelegte Feed/API-Unterstützung. Neue Quellen erst nach Nutzerfreigabe automatisch crawlen."
+    },
+    {
+      "name": "SCHULER Konstruktionen",
+      "kategorie": "3. Regionale Arbeitgeber und öffentliche Träger",
+      "beschreibung": "Konstruktion, CAD, Sondermaschinenbau und Berufseinstieg an mehreren Standorten; Kennziffern sorgfältig abgleichen",
+      "base_url": "https://www.schuler-konstruktionen.de/jobs",
+      "source_type": "manuell",
+      "automatisch": false,
+      "hinweis": "Offizielle Karriereseite manuell öffnen; keine unbelegte Feed/API-Unterstützung. Neue Quellen erst nach Nutzerfreigabe automatisch crawlen."
+    },
+    {
+      "name": "ENRW Energieversorgung Rottweil",
+      "kategorie": "3. Regionale Arbeitgeber und öffentliche Träger",
+      "beschreibung": "Quereinstieg für Ingenieure, technische Energieversorgung und Anlagen; Rottweil",
+      "base_url": "https://enrw.helixjobs.com/",
+      "source_type": "manuell",
+      "automatisch": false,
+      "hinweis": "Offizielle Karriereseite manuell öffnen; keine unbelegte Feed/API-Unterstützung. Neue Quellen erst nach Nutzerfreigabe automatisch crawlen."
+    },
+    {
+      "name": "d.u.h.Group",
+      "kategorie": "3. Regionale Arbeitgeber und öffentliche Träger",
+      "beschreibung": "Siemens NX, CAD/PLM-Beratung, digitale Engineeringprozesse; einzelne Rollen auch Homeoffice/Österreich",
+      "base_url": "https://duh-group-gmbh.jobs.personio.de/?language=de",
+      "source_type": "manuell",
+      "automatisch": false,
+      "hinweis": "Offizielle Karriereseite manuell öffnen; keine unbelegte Feed/API-Unterstützung. Neue Quellen erst nach Nutzerfreigabe automatisch crawlen."
+    },
+    {
+      "name": "FairNetz Reutlingen",
+      "kategorie": "3. Regionale Arbeitgeber und öffentliche Träger",
+      "beschreibung": "Netzmodelle, digitale Zwillinge, Technik-Trainee; Ausbildungsfachrichtung prüfen",
+      "base_url": "https://www.fairnetzgmbh.de/karriere",
+      "source_type": "manuell",
+      "automatisch": false,
+      "hinweis": "Offizielle Karriereseite manuell öffnen; keine unbelegte Feed/API-Unterstützung. Neue Quellen erst nach Nutzerfreigabe automatisch crawlen."
+    },
+    {
+      "name": "Albstadtwerke",
+      "kategorie": "3. Regionale Arbeitgeber und öffentliche Träger",
+      "beschreibung": "Planung von Energie-, Wasser- und Wärmeanlagen sowie Initiativbewerbungen",
+      "base_url": "https://www.albstadtwerke.de/karriere/stellenangebote/",
+      "source_type": "manuell",
+      "automatisch": false,
+      "hinweis": "Offizielle Karriereseite manuell öffnen; keine unbelegte Feed/API-Unterstützung. Neue Quellen erst nach Nutzerfreigabe automatisch crawlen."
+    },
+    {
+      "name": "Stadtwerke Balingen",
+      "kategorie": "3. Regionale Arbeitgeber und öffentliche Träger",
+      "beschreibung": "Energieanlagen und kommunale Infrastruktur; prüfe aktuelle Ausschreibungen",
+      "base_url": "https://stadtwerke-balingen.jobs.personio.com/",
+      "source_type": "manuell",
+      "automatisch": false,
+      "hinweis": "Offizielle Karriereseite manuell öffnen; keine unbelegte Feed/API-Unterstützung. Neue Quellen erst nach Nutzerfreigabe automatisch crawlen."
+    },
+    {
+      "name": "Stadtwerke Hechingen",
+      "kategorie": "3. Regionale Arbeitgeber und öffentliche Träger",
+      "beschreibung": "Kommunale Anlagen, Instandhaltung und Initiativbewerbungen",
+      "base_url": "https://www.stadtwerke-hechingen.de/team/stellenangebote/",
+      "source_type": "manuell",
+      "automatisch": false,
+      "hinweis": "Offizielle Karriereseite manuell öffnen; keine unbelegte Feed/API-Unterstützung. Neue Quellen erst nach Nutzerfreigabe automatisch crawlen."
+    },
+    {
+      "name": "Stadtwerke Tübingen",
+      "kategorie": "3. Regionale Arbeitgeber und öffentliche Träger",
+      "beschreibung": "Energie- und Wärmeversorgung, technische Entwicklung und Projektierung",
+      "base_url": "https://www.swtue.de/karriere.html",
+      "source_type": "manuell",
+      "automatisch": false,
+      "hinweis": "Offizielle Karriereseite manuell öffnen; keine unbelegte Feed/API-Unterstützung. Neue Quellen erst nach Nutzerfreigabe automatisch crawlen."
+    },
+    {
+      "name": "Landratsamt Zollernalbkreis",
+      "kategorie": "3. Regionale Arbeitgeber und öffentliche Träger",
+      "beschreibung": "Kommunale Infrastrukturprojekte; Bauingenieur-Pflichtfachrichtung gesondert überprüfen",
+      "base_url": "https://www.zollernalbkreis.de/",
+      "source_type": "manuell",
+      "automatisch": false,
+      "hinweis": "Offizielle Karriereseite manuell öffnen; keine unbelegte Feed/API-Unterstützung. Neue Quellen erst nach Nutzerfreigabe automatisch crawlen."
+    },
+    {
+      "name": "Landratsamt Sigmaringen",
+      "kategorie": "3. Regionale Arbeitgeber und öffentliche Träger",
+      "beschreibung": "Kommunale technische Verwaltung und Versorgungsprojekte",
+      "base_url": "https://www.landkreis-sigmaringen.de/",
+      "source_type": "manuell",
+      "automatisch": false,
+      "hinweis": "Offizielle Karriereseite manuell öffnen; keine unbelegte Feed/API-Unterstützung. Neue Quellen erst nach Nutzerfreigabe automatisch crawlen."
+    },
+    {
+      "name": "Regierungspräsidium Tübingen",
+      "kategorie": "3. Regionale Arbeitgeber und öffentliche Träger",
+      "beschreibung": "Bau- und Verkehrsprojekte; Voraussetzungen oft Bauingenieurwesen",
+      "base_url": "https://rpt.baden-wuerttemberg.de/service/stellenangebote",
+      "source_type": "manuell",
+      "automatisch": false,
+      "hinweis": "Offizielle Karriereseite manuell öffnen; keine unbelegte Feed/API-Unterstützung. Neue Quellen erst nach Nutzerfreigabe automatisch crawlen."
+    },
+    {
+      "name": "Vermögen und Bau BW",
+      "kategorie": "3. Regionale Arbeitgeber und öffentliche Träger",
+      "beschreibung": "Öffentliche Energie-, Gebäude- und Infrastrukturprojekte",
+      "base_url": "https://www.vbv-bw.de/karriere/stellenangebote",
+      "source_type": "manuell",
+      "automatisch": false,
+      "hinweis": "Offizielle Karriereseite manuell öffnen; keine unbelegte Feed/API-Unterstützung. Neue Quellen erst nach Nutzerfreigabe automatisch crawlen."
+    }
+  ]
+}
